@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Download App - Host & Play</title>
+    <link rel="icon" type="image/png" href="assets/icon.png"/>
+    <title>Download Tag N Seek - Host &amp; Play</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
@@ -81,6 +82,7 @@
         (function () {
             var params = new URLSearchParams(window.location.search);
             var isRally = params.get('app') === 'rally';
+            // TODO: update to Tag N Seek package ID once live on Google Play
             var playUrl = isRally
                 ? 'https://play.google.com/store/apps/details?id=com.rallyraid.arena'
                 : 'https://play.google.com/store/apps/details?id=com.chasetag.arena';
@@ -88,7 +90,7 @@
             var iosUrl = '';
 
             window.__STORE_CONFIG__ = {
-                title: isRally ? 'Rally Raid Arena' : 'Chase Tag Arena',
+                title: isRally ? 'Rally Raid Arena' : 'Tag N Seek',
                 playUrl: playUrl,
                 iosUrl: iosUrl
             };
@@ -107,9 +109,10 @@
 </head>
 <body>
     <div class="card">
-        <h1 id="app-title">Chase Tag Arena</h1>
+        <h1 id="app-title">Tag N Seek</h1>
         <p class="sub" data-i18n="t_142">Install the mobile app to host an arena on your Wi-Fi and watch live on your TV!</p>
 
+        <!-- TODO: update to Tag N Seek package ID once live on Google Play -->
         <a id="play-link" href="https://play.google.com/store/apps/details?id=com.chasetag.arena" class="btn btn-play" data-i18n="t_143">
             Get it on Google Play (Android)
         </a>
