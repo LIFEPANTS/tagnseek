@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="assets/icon.png"/>
-    <title>Download Tag N Seek - Host &amp; Play</title>
+    <title>Download Tag N Seek - Host a New Game</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
@@ -82,10 +82,9 @@
         (function () {
             var params = new URLSearchParams(window.location.search);
             var isRally = params.get('app') === 'rally';
-            // TODO: update to Tag N Seek package ID once live on Google Play
             var playUrl = isRally
                 ? 'https://play.google.com/store/apps/details?id=com.rallyraid.arena'
-                : 'https://play.google.com/store/apps/details?id=com.chasetag.arena';
+                : 'https://play.google.com/store/apps/details?id=com.tagnseek.game';
             // Set App Store URL here once live on iOS App Store:
             var iosUrl = '';
 
@@ -112,8 +111,7 @@
         <h1 id="app-title">Tag N Seek</h1>
         <p class="sub" data-i18n="t_142">Install the mobile app to host an arena on your Wi-Fi and watch live on your TV!</p>
 
-        <!-- TODO: update to Tag N Seek package ID once live on Google Play -->
-        <a id="play-link" href="https://play.google.com/store/apps/details?id=com.chasetag.arena" class="btn btn-play" data-i18n="t_143">
+        <a id="play-link" href="https://play.google.com/store/apps/details?id=com.tagnseek.game" class="btn btn-play" data-i18n="t_143">
             Get it on Google Play (Android)
         </a>
 
@@ -124,7 +122,7 @@
         <div class="steps">
             <div data-i18n="t_146"><b>1.</b> Install &amp; open the app on your phone.</div>
             <div data-i18n="t_147"><b>2.</b> Connect to the <b>same Wi-Fi</b> as your TV.</div>
-            <div data-i18n="t_148"><b>3.</b> Tap <b>Host &amp; Play</b> — your TV will detect it automatically!</div>
+            <div data-i18n="t_148"><b>3.</b> Tap <b>Host a new game</b> — your TV will detect it automatically!</div>
         </div>
     </div>
     <script src="lang.js"></script>
